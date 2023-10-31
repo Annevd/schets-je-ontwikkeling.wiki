@@ -10,7 +10,7 @@ Op basis van de punten die in de opdracht stonden ben ik begonnen met het verzam
 
 ## 2. Meerdere ideeën schetsen (divergeren)
 
-Aan de hand van deze post-its heb ik 3 verschillende ideëen voor metaforen geschetst.
+Aan de hand van deze post-its heb ik 3 verschillende ideeën voor metaforen geschetst.
 
 ### Idee 1:
 
