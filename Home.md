@@ -38,3 +38,8 @@ Op de stippellijn die de route aangeeft heb ik opgeschreven wat ik allemaal gele
 De titel van mijn praatplaat is: 'Confidence is Key'. Zelfverzekerdheid is voor mij namelijk dé sleutel naar het behalen van mijn doelen. Dit heb ik weergegeven door een sleutel te tekenen dichtbij de schatkist. 
 
 Daarnaast heb ik gekozen om een rode kleur te gebruiken om mijn route en eindbestemming te weergeven om het extra duidelijk te maken en de aandacht daarnaartoe te trekken.
+
+## Uitwerking
+
+![IMG_8711](https://github.com/Annevd/schets-je-ontwikkeling/assets/144004647/9c7ca50f-2921-4408-aedc-4436b4a41010)
+
