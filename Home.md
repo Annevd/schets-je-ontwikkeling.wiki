@@ -31,3 +31,5 @@ Bij dit idee heb ik inspiratie genomen van Super Mario Bros. In deze metafoor pr
 De metafoor in dit idee is een roadtrip met als eindbestemming de bergen. Ook hier kom je meerdere obstakels (valkuilen) tegen zoals een stoplicht, zebrapad en zodra je de drukke stad verlaat een eland op de weg en een lekke band.
 
 ## 3. Een idee uitwerken (convergeren)
+
+Ik heb ervoor gekozen om idee 1 uit te werken. Ik heb een schatkaart getekend met de reis die ik afleg om uiteindelijk mijn doel te behalen, in dit geval na semester 1 en 2. Onderweg vind je verschillende obstakels/valkuilen die mij wellicht tegenhouden van het behalen van mijn doelen. Deze heb ik ook in een aparte legenda links gezet om dat nog meer duidelijk te maken. Op de stippellijn die de route aangeeft heb ik opgeschreven wat ik allemaal geleerd heb (semester 1) en wat ik nog wil leren (semester 2). De titel van mijn praatplaat is: 'Confidence is Key'. Zelfverzekerdheid is voor mij namelijk dé sleutel naar het behalen van mijn doelen. Dit heb ik weergegeven door een sleutel te tekenen dichtbij de schatkist.
